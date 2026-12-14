@@ -1,89 +1,68 @@
-<div align="center">
+<h1>
+  Hi, I'm Pedro
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" alt="" width="36" height="36" />
+</h1>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00d9ff,100:0d1117&height=140&section=header&animation=fadeIn" width="100%"/>
-
-# Pedro Fiamoncini
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=520&lines=Full+Stack+Developer;Java+%7C+Spring+Boot+%7C+React+%7C+Vue.js;Construindo+solu%C3%A7%C3%B5es+que+fazem+a+diferen%C3%A7a)](https://git.io/typing-svg)
-
-<br/>
-
-<a href="https://www.linkedin.com/in/pedro-alegriafiamoncini/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>&nbsp;
-<a href="mailto:pedroafiamoncini1@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-</a>&nbsp;
-<a href="https://wa.me/5547999975934">
-  <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
-</a>&nbsp;
-<a href="https://twitter.com/pedroafiamoncini">
-  <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter"/>
+<a href="https://github.com/Fiamoncini">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=3CCF6E&vCenter=true&width=560&height=30&lines=Back-end+%26+Linux+in+production;ESP32+firmware+that+heals+itself;AI+that+talks+to+real+systems+(MCP)" alt="Back-end and Linux in production. ESP32 firmware that heals itself. AI that talks to real systems." />
 </a>
 
-<br/><br/>
+Software developer from Santa Catarina, Brazil. I build and run the back-end of an ERP used by internet service providers: billing, tax invoices, RADIUS authentication and the Linux servers underneath. I study Computer Science at FURB.
 
-📍 **Blumenau, SC** · 🇧🇷 Brasil
+Lately I've been working on hardware that has to run unattended, AI integrations that act on real systems (MCP servers, WhatsApp assistants), and keeping production secure, including the response to a security incident in 2026.
 
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" alt="" width="28" height="28" /> Featured project
 
----
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <h3><a href="https://github.com/Fiamoncini/esp32-cloud-gate">esp32-cloud-gate</a></h3>
+      <p>Opens my parents' sliding gate from anywhere. Used every day by the family since August 2026.</p>
+      <ul>
+        <li>ESP32 firmware: OTA updates with automatic rollback, watchdog, Wi-Fi and server-silence recovery</li>
+        <li>Node.js bridge: role-based tokens, brute-force lockout, schedules, Web Push, Siri endpoint</li>
+        <li>PWA with a strict Content-Security-Policy, 32 tests, CI that builds the firmware on every push</li>
+      </ul>
+      <p>
+        <a href="https://github.com/Fiamoncini/esp32-cloud-gate"><img src="https://img.shields.io/badge/C%2B%2B-ESP32-00599C?style=flat-square&logo=espressif&logoColor=white" alt="C++ ESP32" /></a>
+        <a href="https://github.com/Fiamoncini/esp32-cloud-gate"><img src="https://img.shields.io/badge/Node.js-Express_5-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js Express 5" /></a>
+        <a href="https://github.com/Fiamoncini/esp32-cloud-gate/actions"><img src="https://github.com/Fiamoncini/esp32-cloud-gate/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
+      </p>
+    </td>
+    <td width="42%" align="center">
+      <a href="https://github.com/Fiamoncini/esp32-cloud-gate">
+        <img src="https://raw.githubusercontent.com/Fiamoncini/esp32-cloud-gate/main/docs/screenshots/app.png" width="210" alt="Gate app: connected, ready to trigger" />
+      </a>
+    </td>
+  </tr>
+</table>
 
-### 🧑‍💻 Sobre mim
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" alt="" width="28" height="28" /> What I work with
 
-Gosto de transformar problemas complexos em soluções simples, performáticas e bem estruturadas. Sempre buscando aprender algo novo e contribuir com a comunidade dev.
+<p>
+  <img src="https://skillicons.dev/icons?i=c,cpp,arduino,nodejs,ts,php,python,linux,bash,postgres,git&theme=dark&perline=11" alt="C, C++, Arduino, Node.js, TypeScript, PHP, Python, Linux, Bash, PostgreSQL, Git" />
+</p>
 
----
-</div>
+| | |
+|---|---|
+| <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Electric%20Plug.png" alt="" width="20" height="20" /> **Embedded** | ESP32 with Arduino, relays and sensors, OTA, watchdogs |
+| <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png" alt="" width="20" height="20" /> **Back-end** | Node.js, PHP, REST and SOAP integrations with certificates, PostgreSQL |
+| <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Satellite%20Antenna.png" alt="" width="20" height="20" /> **Networks & Linux** | Servers in production, RADIUS, DNS, TCP/IP, hardening |
+| <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" alt="" width="20" height="20" /> **AI integration** | MCP servers, LLM assistants on WhatsApp, agents wired to business systems |
 
-### ⚙️ Tech Stack
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Seedling.png" alt="" width="28" height="28" /> Learning now
 
-<div align="center">
+C from K&R, Bash done properly (ShellCheck), ESP-IDF with FreeRTOS, and embedded Linux with Buildroot.
 
-**Back-end**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Fiamoncini/Fiamoncini/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Fiamoncini/Fiamoncini/output/snake.svg" />
+  <img alt="Contribution graph being eaten by a snake" src="https://raw.githubusercontent.com/Fiamoncini/Fiamoncini/output/snake.svg" />
+</picture>
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Envelope%20with%20Arrow.png" alt="" width="28" height="28" /> Contact
 
-**Front-end**
+<a href="https://www.linkedin.com/in/pedro-alegriafiamoncini/"><img src="https://img.shields.io/badge/LinkedIn-Pedro_Fiamoncini-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:pedroafiamoncini1@gmail.com"><img src="https://img.shields.io/badge/Email-pedroafiamoncini1%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-**Banco de Dados & Ferramentas**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-</div>
-
----
-
-### 📊 GitHub Stats
-
-<br/>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=Fiamoncini&theme=tokyonight&hide_border=true&background=0d1117&ring=00d9ff&fire=00d9ff&currStreakLabel=00d9ff" alt="GitHub Streak"/>
-</div>
-
----
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=Fiamoncini&color=00d9ff&style=flat-square&label=Visitas+no+perfil" alt="Profile views"/>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00d9ff,100:0d1117&height=100&section=footer&animation=fadeIn" width="100%"/>
-
-</div>
+<sub>🇧🇷 Também falo português. Open to embedded and back-end roles, on site in the Blumenau region or remote.</sub>
