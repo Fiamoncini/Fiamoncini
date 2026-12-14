@@ -15,7 +15,7 @@ Lately I've been working on hardware that has to run unattended, AI integrations
 
 <table>
   <tr>
-    <td width="58%" valign="top">
+    <td width="64%" valign="top">
       <h3><a href="https://github.com/Fiamoncini/esp32-cloud-gate">esp32-cloud-gate</a></h3>
       <p>Opens my parents' sliding gate from anywhere. Used every day by the family since August 2026.</p>
       <ul>
@@ -29,9 +29,9 @@ Lately I've been working on hardware that has to run unattended, AI integrations
         <a href="https://github.com/Fiamoncini/esp32-cloud-gate/actions"><img src="https://github.com/Fiamoncini/esp32-cloud-gate/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
       </p>
     </td>
-    <td width="42%" align="center">
+    <td width="36%" align="center">
       <a href="https://github.com/Fiamoncini/esp32-cloud-gate">
-        <img src="https://raw.githubusercontent.com/Fiamoncini/esp32-cloud-gate/main/docs/screenshots/app.png" width="210" alt="Gate app: connected, ready to trigger" />
+        <img src="https://raw.githubusercontent.com/Fiamoncini/esp32-cloud-gate/main/docs/screenshots/app.png" width="170" alt="Gate app: connected, ready to trigger" />
       </a>
     </td>
   </tr>
